@@ -1,11 +1,10 @@
 #### The universal Brouter profile template for bike profiles
 
-* This repository is for the development versions of Bicycle Brouter profile template, that may be a head of my released [Bicycle profiles](https://github.com/poutnikl/Brouter-profiles/raw/master/BR-Bike-Profiles.zip). 
-* See also at [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles).
+* This repository is for the development versions of Bicycle Brouter profile template, that may be a head of my released Bicycle profiles at [Selected BRouter profiles repository](https://github.com/poutnikl/Brouter-profiles).
 
-* You can derive respective versions of the profiles from this latest [Template file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf) by 2 ways. 
+* You can derive all bicycle profiles from this latest [Template file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf) by 2 ways. 
 
-    * 1/ Use modification table below ( for now not covering all profiles ). While saving, do not forget the .brf extension.
+    * 1/ Use modification table below ( needs update ). 
     * 2/ Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat). 
         * Check its prerequisities inside the batch code ( presence and provided location of sed.exe, wget.exe and (later will be optional) 7z.exe utilities.)
         * Run the batch with "bike" parameter as "sedbatch bike" from the Windows command line.
@@ -38,7 +37,5 @@
 |                      |assign smallpaved_factor 2.0    | to  paved tracks                                         |
 
 
-* See also 
-    * [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) and
-    * [Brouter profiles wiki pages](https://github.com/poutnikl/Brouter-profiles/wiki)
+* See also [Brouter profiles wiki pages](https://github.com/poutnikl/Brouter-profiles/wiki)
 
