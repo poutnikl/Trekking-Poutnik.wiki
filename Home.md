@@ -1,7 +1,7 @@
 #### The universal Brouter profile template for bike profiles, focused on Trekking
 
-* The Trekking-Poutnik+ profile template, is used for the creation of selected Bicycle profiles at [BRouter profiles repository](https://github.com/poutnikl/Brouter-profiles).
-     *  +To distinguish it from the standard Trekking profile
+* The Trekking-Poutnik(+) profile template, is used for the creation of selected Bicycle profiles at [BRouter profiles repository](https://github.com/poutnikl/Brouter-profiles).
+     *  (+)To distinguish it from the standard Trekking profile
 
 * You can derive profiles not contained at above from the [Template file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf) by 2 ways. 
 
