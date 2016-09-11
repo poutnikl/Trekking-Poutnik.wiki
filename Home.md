@@ -1,8 +1,9 @@
-#### The universal Brouter profile template for bike profiles
+#### The universal Brouter profile template for bike profiles, focused on Trekking
 
-* This repository is for the development versions of Bicycle Brouter profile template, that may be a head of my released Bicycle profiles at [Selected BRouter profiles repository](https://github.com/poutnikl/Brouter-profiles).
+* The Trekking-Poutnik+ profile template, is used for the creation of selected Bicycle profiles at [BRouter profiles repository](https://github.com/poutnikl/Brouter-profiles).
+     *  +To distinguish it from the standard Trekking profile
 
-* You can derive all bicycle profiles from this latest [Template file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf) by 2 ways. 
+* You can derive profiles not contained at above from the [Template file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf) by 2 ways. 
 
     * 1/ Use modification table below ( needs update ). 
     * 2/ Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat). 
