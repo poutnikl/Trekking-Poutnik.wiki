@@ -6,10 +6,7 @@
 * You can derive profiles not contained at above from the [Template file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf) by 2 ways. 
 
     * 1/ Use modification table below ( needs update ). 
-    * 2/ Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat). 
-        * Check its prerequisities inside the batch code ( presence and provided location of sed.exe, wget.exe and (later will be optional) 7z.exe utilities.)
-        * Run the batch with "bike" parameter as "sedbatch bike" from the Windows command line.
-
+    * 2/ Use this [advanced user guide for the profile generation](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles)
 
 
 |Profile name/code     |What to change / was changed    |Comment                                                   |
