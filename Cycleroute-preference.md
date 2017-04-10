@@ -1,10 +1,19 @@
 The system of cycle route prioritization was reworked in Trekking-Poutnik v2.6. 
 
-There is used numerical parameter cycleroute_pref with value range 0.0 - 1.0 as before.
+There is used numerical parameter **cycleroute_pref** with value range 0.0 - 1.0 as before.
+The raw costfactor CF is modified as CF = CF + correction.
 
-The raw costfactor CF is modified for non cycleroutes as CF + cycleroute_pref.
+For non cycleroutes:               correction = cycleroute_pref.
+For international cycleroutes:     correction =  boostcoef = ( 1 - CF ) * cycleroute_pref.
+    For cycleroute_pref=1.0, final costfactor is always 1.0
 
-....to be finished.
+For national cycleroutes NCN and "local" cycleroutes ( LCN, RCN ),
+the correction is a weighted average of the above corrections.
+correction = cycleroute_pref * ncrcoef + boostcoef * ( 1 - ncrcoef )
+correction = cycleroute_pref * lcrcoef + boostcoef * ( 1 - lcrcoef )
+
+lcrcoef = cycleroute_pref
+ncrcoef = cycleroute_pref * 0.2
 
 | CRP | CF   | CF No CR | CF LCR | CF NCR | CR iCR |
 |-----|------|----------|--------|--------|--------|
