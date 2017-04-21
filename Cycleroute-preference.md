@@ -1,5 +1,6 @@
-The system of cycle route prioritization was reworked in Trekking-Poutnik v2.6. 
+The system of cycle route prioritization was reworked in incoming Trekking-Poutnik v2.6. ( currently develop branch )
 
+* It distinguishes cycleroutes ( CR ) as short distance ones SDCR ( Local LCN and regional RCN ) and  long distance LDCR ( national NCN and international ICN )
 * The numerical parameter **cycleroute_pref** with value range 0.0 - 1.0 remains.
 * The raw costfactor CF is modified as CF = CF + correction.
 * For non cycleroutes, correction =  cycleroute_pref.
@@ -9,10 +10,14 @@ the correction is a weighted average of the above corrections.
    * NCN correction = cycleroute_pref * ncncoef + boostcoef * ( 1 - ncncoef )
    * LCN correction = cycleroute_pref * lcncoef + boostcoef * ( 1 - lcncoef )
 
-lcrcoef = cycleroute_pref
+lcrcoef = cycleroute_pref * 1.0
 ncrcoef = cycleroute_pref * 0.2
 
 CF=Costfactor, CR=cycleroute, LCR/RCR/NCR/ICN = Local/Regional/National/International cycleroute
+
+Small values of CF  ( <=0.2 ) mildly penalizes non cycleroutes - good for short distance trips
+Medium values ( 0.3 .. 0.7  ) Penalizes non cycleroutes, prefers short distance cycleroutes, strongly prefers long distance cycleroute. Good for medium distance treks.
+Medium values ( 0.3 .. 0.7  ) Penalizes non cycleroutes, prefers short distance cycleroutes, strongly prefers long distance cycleroute. Good for long distance treks, following long distance cycleroutes.
 
 | Cycleroute_pref | Original CF  | Non CR CF | LCR/RCR CF  | NCR CF | ICR CF |
 |-----|------|----------|--------|--------|--------|
