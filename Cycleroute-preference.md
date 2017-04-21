@@ -15,9 +15,13 @@ ncrcoef = cycleroute_pref * 0.2
 
 CF=Costfactor, CR=cycleroute, LCR/RCR/NCR/ICN = Local/Regional/National/International cycleroute
 
-Small values of CF  ( <=0.2 ) mildly penalizes non cycleroutes - good for short distance trips
-Medium values ( 0.3 .. 0.7  ) Penalizes non cycleroutes, prefers short distance cycleroutes, strongly prefers long distance cycleroute. Good for medium distance treks.
-Medium values ( 0.3 .. 0.7  ) Penalizes non cycleroutes, prefers short distance cycleroutes, strongly prefers long distance cycleroute. Good for long distance treks, following long distance cycleroutes.
+Mod|Values|Effects
+---|---|---
+Ignore cycleroutes|0.0|Marking as cycleroute has no effect
+Short distance trips|<=0.2|mildly penalizes non CRs
+Mediums distance treks| 0.3 .. 0.7|Penalizes non CRs, prefers short distance cycleroutes, strongly prefers long distance cycleroute. 
+Long distance treks|>=0.8|ICN strongly pushed toward CF=1.0, NCN mildly penalized. Strongly penalizes short distance CRs and even more non CRs. Aimed for following long distance cycleroutes, mainly ICN.
+
 
 | Cycleroute_pref | Original CF  | Non CR CF | LCR/RCR CF  | NCR CF | ICR CF |
 |-----|------|----------|--------|--------|--------|
