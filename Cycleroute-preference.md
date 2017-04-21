@@ -25,7 +25,7 @@ Long distance treks|>=0.8|ICN strongly pushed toward CF=1.0, NCN mildly penalize
 You can see 3 charts, for roads having initially costfactor 1.0, 1.5 and 2.5.  
 The cycleroute preference is on the horizontal axis.
 The final costfactor is on the vertical axis.
-Green is ICN, Blue is ICN, Orange is LCN/RCN, Grey is non CR.
+Green is CF for ICN, Blue for NCN, Orange for LCN/RCN, Grey for nonCR.
 Red is the original CF.
 
 ![New Trekking cycleroute_pref graph](img/BrouterCRP.png)
