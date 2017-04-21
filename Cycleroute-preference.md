@@ -23,6 +23,8 @@ Mediums distance treks| 0.3 .. 0.7|Penalizes non CRs, prefers short distance cyc
 Long distance treks|>=0.8|ICN strongly pushed toward CF=1.0, NCN mildly penalized. Strongly penalizes short distance CRs and even more non CRs. Aimed for following long distance cycleroutes, mainly ICN.
 
 
+![New Trekking cycleroute_pref graph](img/BrouterCRP.png)
+
 | Cycleroute_pref | Original CF  | Non CR CF | LCR/RCR CF  | NCR CF | ICR CF |
 |-----|------|----------|--------|--------|--------|
 | 0   | 1.00 | 1.00     | 1.00   | 1.00   | 1.00   |
@@ -42,5 +44,3 @@ Long distance treks|>=0.8|ICN strongly pushed toward CF=1.0, NCN mildly penalize
 | 0.5 | 2.00 | 2.50     | 2.00   | 1.60   | 1.50   |
 | 0.8 | 2.00 | 2.80     | 2.48   | 1.46   | 1.20   |
 | 1   | 2.00 | 3.00     | 3.00   | 1.40   | 1.00   |
-
-![New Trekking cycleroute_pref graph](img/BrouterCRP.png)
