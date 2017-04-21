@@ -7,11 +7,11 @@ The system of cycle route prioritization was reworked in incoming Trekking-Poutn
 * For international cycleroutes(ICN): correction = "boostcoef " = ( 1 - CF ) * cycleroute_pref.
 * For national cycleroutes NCN and "local" cycleroutes ( LCN, RCN ),   
 the correction is a weighted average of the above corrections.
-   * NCN correction = cycleroute_pref * ncncoef + boostcoef * ( 1 - ncncoef )
-   * LCN correction = cycleroute_pref * lcncoef + boostcoef * ( 1 - lcncoef )
+   * lcrcoef = cycleroute_pref * 1.0
+   * ncrcoef = cycleroute_pref * 0.2
+   * NCN correction = cycleroute_pref * ncrcoef + boostcoef * ( 1 - ncrcoef )
+   * LCN correction = cycleroute_pref * lcrcoef + boostcoef * ( 1 - lcrcoef )
 
-lcrcoef = cycleroute_pref * 1.0
-ncrcoef = cycleroute_pref * 0.2
 
 CF=Costfactor, CR=cycleroute, LCR/RCR/NCR/ICN = Local/Regional/National/International cycleroute
 
