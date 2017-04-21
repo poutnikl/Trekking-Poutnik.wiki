@@ -33,3 +33,5 @@ CF=Costfactor, CR=cycleroute, LCR/RCR/NCR/ICN = Local/Regional/National/Internat
 | 0.5 | 2.00 | 2.50     | 2.00   | 1.60   | 1.50   |
 | 0.8 | 2.00 | 2.80     | 2.48   | 1.46   | 1.20   |
 | 1   | 2.00 | 3.00     | 3.00   | 1.40   | 1.00   |
+
+![New Trekking cycleroute_pref graph](img/BrouterCRP.png)
